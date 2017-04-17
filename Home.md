@@ -23,11 +23,10 @@ The core engine is partly taken from [GridList project](https://github.com/hoots
 gridster collisions are very basic, we pushed towards better UX and found alternative ways for dealing with collisions.
 > * We wanted out-of-the-box responsiveness, and the entire grid system was build fluid, relative to any parent container.
 > * We needed the grid logic to be a DOM-less lib outside the jQuery plugin. This allows us to compute grid positions on the server-side and run kick-ass fast tests with Node.
-> * Another more particular thing we needed was widgets that had height=0, which means they stretch on however many rows a grid has. We show timelines like this. It also works for width=0.
 
 Besides that as an Angular 2 project:
-* It is done with thinking about performance. Excludes not relevant events/actions from change detection (e.g. dragging) by using NgZone and "onPush" ChangeDetectionStrategy.
-* 
-*
+* It is done with thinking about performance. It excludes not relevant events/actions from change detection (e.g. dragging) by using NgZone and "onPush" ChangeDetectionStrategy. Other solutions can generate unnecessary change detection loops.
+* Dragging one widget makes space for it by moving all others 
+* Resize can be done in any direction by handling any of the corner or edge of Gridster Item. This is 
 
 ## What Is The Origin Of Angular2gridster?
