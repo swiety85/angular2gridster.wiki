@@ -1,5 +1,5 @@
 1. [What Is Angular2gridster?](#what-is-angular2gridster)
-2. Why Angular2gridster?
+2. [Why Angular2gridster?](#why-angular2gridster)
 3. What Is The Origin Of Angular2gridster?
 
 ## What Is Angular2gridster?
@@ -14,19 +14,12 @@ Learn more about "How It Works" and "How To Use".
 
 ## Why Angular2gridster?
 Gridster is well known solution that helps developers to provide easy configurable and manageable dashboard solution. This project is not pure Angular 2 reflection of Gridster jQuery plugin but dedicated solution that follows some parts of the famous Gridster.
-The core engine is partly taken from [GridList project](https://github.com/hootsuite/grid#faq-why-not-gridster), that is great alternative for "normal" Gridster. The GridList provides set of points that prove it (and fits Angular2Gridster as well):
-
-> ## FAQ: Why not gridster?
-> * Their README reads Ducksboard is no longer active in their development. There are a few notable forks but it's hard to assert their reliability.
-> * gridster works vertically while our solution works both vertically and horizontally.
-> * Our lib contains over 5 times fewer code.
-gridster collisions are very basic, we pushed towards better UX and found alternative ways for dealing with collisions.
-> * We wanted out-of-the-box responsiveness, and the entire grid system was build fluid, relative to any parent container.
-> * We needed the grid logic to be a DOM-less lib outside the jQuery plugin. This allows us to compute grid positions on the server-side and run kick-ass fast tests with Node.
+The core engine is partly taken from [GridList project](https://github.com/hootsuite/grid), that is great alternative for "normal" Gridster. The GridList provides set of points ["FAQ: Why not gridster?"](https://github.com/hootsuite/grid#faq-why-not-gridster) that proves advantage over Gridster, and most of them fit this project as well.
 
 Besides that as an Angular 2 project:
-* It is done with thinking about performance. It excludes not relevant events/actions from change detection (e.g. dragging) by using NgZone and "onPush" ChangeDetectionStrategy. Other solutions can generate unnecessary change detection loops.
-* Dragging one widget makes space for it by moving all others 
-* Resize can be done in any direction by handling any of the corner or edge of Gridster Item. This is 
+* placeholder - every pending change of gridster item (e.g. while dragging or resizing) renders placeholder that shows potential state of widgets if change will be finished
+* repositioning widgets UX improvements - changing place of widget can be done by one drag and drop gesture. In case when space is occupied by other widgets, Component reflows widgets to make space for one the user drags.
+* resizing widgets UX improvements - widget can be resized in every direction by drag n drop by handler on widgets any edge or corner. Like in case of repositioning - in case of resize space is occupied, Component reflows widgets to make space for one the user resizes. In most of use case the user must first reposition element to change it's position but not in our case
+* performance optimized. Component uses "onPush" ChangeDetectionStrategy. It also reduces amounts of change detection loops by using power of NgZone in places that is not necessary (e.g. mousemove event is triggered very frequently and by default it calls "detectChange" - this in case of more complex UI can generate performance issues)
 
 ## What Is The Origin Of Angular2gridster?
