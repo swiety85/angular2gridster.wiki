@@ -14,7 +14,8 @@ Learn more about "How It Works" and "How To Use".
 
 ## Why Angular2gridster?
 Gridster is well known solution that helps developers to provide easy configurable and manageable dashboard solution.
-This project is **not** Angular 2 reflection of Gridster jQuery plugin but dedicated solution that follows some parts of the famous Gridster.
+
+This project **is not** Angular 2 reflection of Gridster jQuery plugin but dedicated solution that follows some parts of the famous Gridster.
 The core engine is partly taken from [GridList](https://github.com/hootsuite/grid) project, that is great alternative for "normal" Gridster. The GridList provides set of points ["FAQ: Why not gridster?"](https://github.com/hootsuite/grid#faq-why-not-gridster) that proves advantage over Gridster, and most of them fit this project as well.
 
 Besides that as an Angular 2 project:
