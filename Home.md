@@ -1,7 +1,6 @@
-1. [What Is Angular2gridster](#what-is-angular2gridster)
-2. Why Angular2gridster
-3. What Is The Final Idea Of Angular2gridster?
-4. What Is The Origin Of Angular2gridster?
+1. [What Is Angular2gridster?](#what-is-angular2gridster)
+2. Why Angular2gridster?
+3. What Is The Origin Of Angular2gridster?
 
 ## What Is Angular2gridster?
 It is an Angular 2 (or higher) module that provide set of components and directives to render and manage a board of widgets.
@@ -12,3 +11,23 @@ The module provide following components/directives:
 * _GridsterItemPrototypeDirective_ - tool for adding new items in the board by drag and drop prototype element.
 
 Learn more about "How It Works" and "How To Use".
+
+## Why Angular2gridster?
+Gridster is well known solution that helps developers to provide easy configurable and manageable dashboard solution. This project is not pure Angular 2 reflection of Gridster jQuery plugin but dedicated solution that follows some parts of the famous Gridster.
+The core engine is partly taken from [GridList project](https://github.com/hootsuite/grid#faq-why-not-gridster), that is great alternative for "normal" Gridster. The GridList provides set of points that prove it (and fits Angular2Gridster as well):
+
+> ## FAQ: Why not gridster?
+> * Their README reads Ducksboard is no longer active in their development. There are a few notable forks but it's hard to assert their reliability.
+> * gridster works vertically while our solution works both vertically and horizontally.
+> * Our lib contains over 5 times fewer code.
+gridster collisions are very basic, we pushed towards better UX and found alternative ways for dealing with collisions.
+> * We wanted out-of-the-box responsiveness, and the entire grid system was build fluid, relative to any parent container.
+> * We needed the grid logic to be a DOM-less lib outside the jQuery plugin. This allows us to compute grid positions on the server-side and run kick-ass fast tests with Node.
+> * Another more particular thing we needed was widgets that had height=0, which means they stretch on however many rows a grid has. We show timelines like this. It also works for width=0.
+
+Besides that as an Angular 2 project:
+* It is done with thinking about performance. Excludes not relevant events/actions from change detection (e.g. dragging) by using NgZone and "onPush" ChangeDetectionStrategy.
+* 
+*
+
+## What Is The Origin Of Angular2gridster?
