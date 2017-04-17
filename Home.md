@@ -23,3 +23,4 @@ Besides that as an Angular 2 project:
 * **performance optimized** - component uses "onPush" ChangeDetectionStrategy. It also reduces amounts of change detection loops by using power of NgZone in places that is not necessary (e.g. mousemove event is triggered very frequently and by default it calls "detectChange" - this in case of more complex UI can generate performance issues)
 
 ## What Is The Origin Of Angular2gridster?
+This project was created on idea of [GridList](https://github.com/hootsuite/grid). Great alternative for Gridster. The concept is similar, but it has a lot of improvements in core implementations that are essential for end usage.
