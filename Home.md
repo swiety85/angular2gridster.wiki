@@ -10,4 +10,5 @@ The module provide following components/directives:
 * _GridsterComponent_ - responsible for rendering board and gathering items (widgets) represented by _GridsterItemComponents_
 * _GridsterItemComponent_ - represets dashboard widgets. It provides different set of features like dragging, resizing etc. This component is integral part of _GridsterComponent_ and can only be rendered inside the board.
 * _GridsterItemPrototypeDirective_ - tool for adding new items in the board by drag and drop prototype element.
-More detailed info can be found on "How to use" part.
+
+Learn more about "How It Works" and "How To Use".
