@@ -8,9 +8,9 @@ The most common use case for this is administration dashboards with widgets. The
 The module provide following components/directives:
 * _GridsterComponent_ - responsible for rendering board and gathering items (widgets) represented by _GridsterItemComponents_
 * _GridsterItemComponent_ - represets dashboard widgets. It provides different set of features like dragging, resizing etc. This component is integral part of _GridsterComponent_ and can only be rendered inside the board.
-* _GridsterItemPrototypeDirective_ - tool for adding new items in the board by drag and drop prototype element.
+* _GridsterItemPrototypeDirective_ - tool for adding new items in the board by drag and drop "prototype" element.
 
-Learn more about "How It Works" and "How To Use".
+Learn more about "How To Use".
 
 ## Why Angular2gridster?
 Gridster is well known solution that helps developers to provide easy configurable and manageable dashboard solution.
