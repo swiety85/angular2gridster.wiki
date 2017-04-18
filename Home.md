@@ -18,7 +18,7 @@ Common Gridster project is well known solution that helps developers to provide 
 This project **is not** Angular 2 reflection of Gridster jQuery plugin but dedicated solution that follows some parts of the famous Gridster.
 The core engine is partly taken from [GridList](https://github.com/hootsuite/grid) project, that is great alternative for "normal" Gridster. The GridList provides set of points ["FAQ: Why not gridster?"](https://github.com/hootsuite/grid#faq-why-not-gridster) that proves advantage over Gridster, and most of them fit this project as well.
 
-Besides that as an Angular 2 project:
+Other the that, as an Angular 2 project, it has following advantages :
 * **placeholder** - every pending change of gridster item (e.g. while dragging or resizing) renders placeholder that shows potential state of widgets if change will be finished
 * **repositioning widgets UX improvements** - changing place of widget can be done by one drag and drop gesture. In case when space is occupied by other widgets, Component reflows widgets to make space for one the user drags.
 * **resizing widgets UX improvements** - widget can be resized in every direction by drag n drop by handler on widgets any edge or corner. Like in case of repositioning - in case of resize space is occupied, Component reflows widgets to make space for one the user resizes. In most cases the user must first reposition element to change it's position and than resize, in our case it's just resize by top or left edge.
