@@ -20,8 +20,8 @@ The core engine is partly taken from [GridList](https://github.com/hootsuite/gri
 
 Other the that, it has following advantages over alternatives:
 * **placeholder** - every pending change of gridster item (e.g. while dragging or resizing) renders placeholder that shows potential state of widgets if change will be ended
-* **repositioning widgets UX improvements** - changing place of widget can be done by one drag and drop gesture. In case when space is occupied by other widgets, component reflows widgets position to make space for one the user drags.
-* **resizing widgets UX improvements** - widget can be resized in every direction by drag n drop by handler on widgets any edge or corner. Like in case of repositioning - in case of resize space is occupied, Component reflows widgets to make space for one the user resizes. In most cases the user must first reposition element to change it's position and than resize, in our case it's just resize by top or left edge.
+* **repositioning widgets UX improvements** - changing place of widget can be done by one drag and drop gesture. In case when space is occupied by other widgets, component reflows widgets positions to make space for one the user drags.
+* **resizing widgets UX improvements** - widget can be resized in every direction by drag n drop by handler on widgets any edge or corner. Like in case of repositioning - in case of resize space is occupied, component reflows widgets positions to make space for one the user resizes. In most cases the user must first reposition element to change it's position and than resize, in our case it's just resize by top or left edge.
 * **performance optimized** - component uses "onPush" ChangeDetectionStrategy. It also reduces amounts of change detection loops by using power of NgZone in places that is not necessary (e.g. mousemove event is triggered very frequently and by default it calls "detectChange" - this in case of more complex UI can generate performance issues)
 
 ## What Is The Origin Of Angular2gridster?
