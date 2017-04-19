@@ -1,6 +1,6 @@
 ## Contents
 1. [Installation](#installation)
-2. [Dashboard with drag and resize](#dashboard_with_drag_and_resize)
+2. [Dashboard with drag and resize](#dashboard-with-drag-and-resize)
 3. Adding widgets by drag from outside
 4. Dynamic dashboard configuration change
 5. Responsive behaviour
