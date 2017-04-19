@@ -1,5 +1,5 @@
 ## Contents
-1. Installation
+1. [Installation](#installation)
 2. Dashboard with drag and resize
 3. Adding widgets by drag from outside
 4. Dynamic dashboard configuration change
