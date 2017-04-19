@@ -31,8 +31,9 @@ export class AppModule { }
 The example code shows AppModule, but it could also be imported in other module - depends where you want to use it.
 
 ## Dashboard with drag and resize
+It's enough to place following code in component your want to render dashboard:
 ```html
-  <gridster [options]="gridsterOptions" [draggableOptions]="gridsterDraggableOptions">
+  <gridster [options]="gridsterOptions" [draggableOptions]="{ handlerClass: 'panel-heading' }">
 
     <gridster-item *ngFor="let widget of widgets"
       [(x)]="widget.x" [(y)]="widget.y" [(w)]="widget.w" [(h)]="widget.h">
@@ -41,14 +42,20 @@ The example code shows AppModule, but it could also be imported in other module 
 
   </gridster>
 ```
+
+Gridster configuration can be defined as follows:
 ```js
+widgets: Array<any> = [...];
 gridsterOptions = {
     lanes: 5,
     direction: 'vertical',
     dragAndDrop: true,
     resizable: true
-  }
+  };
 ```
+`DraggableOptions` is optional configuration. In this example it defines that dragging widgets should be only possible by element with given class.
+By default drag is possible by all widget element.
+
 ## Adding widgets by drag from outside
 
 ## Dynamic dashboard configuration change
