@@ -41,6 +41,14 @@ The example code shows AppModule, but it could also be imported in other module 
 
   </gridster>
 ```
+```js
+gridsterOptions = {
+    lanes: 5,
+    direction: 'vertical',
+    dragAndDrop: true,
+    resizable: true
+  }
+```
 ## Adding widgets by drag from outside
 
 ## Dynamic dashboard configuration change
