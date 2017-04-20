@@ -47,10 +47,10 @@ Gridster configuration can be defined as follows:
 ```js
 widgets: Array<any> = [...];
 gridsterOptions = {
-  lanes: 5,
-  direction: 'vertical',
-  dragAndDrop: true,
-  resizable: true
+  lanes: 5, // how many lines (grid cells) dashboard has
+  direction: 'vertical', // items floating direction: vertical/horizontal
+  dragAndDrop: true, // possible to change items position by drag n drop
+  resizable: true // possible to resize items by drag n drop by item edge/corner
 };
 ```
 `DraggableOptions` is optional configuration. In this example it defines that dragging widgets should be only possible by element with given class.
