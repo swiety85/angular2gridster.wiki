@@ -54,7 +54,7 @@ gridsterOptions = {
   };
 ```
 `DraggableOptions` is optional configuration. In this example it defines that dragging widgets should be only possible by element with given class.
-By default drag is possible by all widget element.
+By default drag is possible by any place of `GridsterItem` component.
 
 ## Adding widgets by drag from outside
 
