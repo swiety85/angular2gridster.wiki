@@ -65,7 +65,7 @@ Enabling this solution is as simple as creating set of elements that will be use
 ```
 Config attribute has `helper` option that if set on `true`, element it self will not be dragging but clone that will be created on drag start.
 
-Directive itself will not add any widget to Dashboard, so you have to do it manually, in what ever format you want. To do so, you should use `drop` which is called on element drop on Gridster and provide an `$event` object that has needed data (coords, size, etc.):
+Directive itself will not add any widget to Dashboard, so you have to do it manually, in what ever format you want. To do so, you should register listener for `drop` event that provide an `$event` object with all needed data for creating new widget (coords, size, etc.):
 ```js
 addWidget(event: any) {
     this.widgets.push({
