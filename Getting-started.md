@@ -28,7 +28,7 @@ import { GridsterModule } from 'angular2gridster';
 })
 export class AppModule { }
 ```
-The example code shows AppModule, but it could also be imported in other module - depends where you want to use it.
+The example it imports in AppModule, but it could also be imported in any other module - depends where you want to use it.
 
 ## Dashboard with drag and resize
 It's enough to place following code in component your want to render dashboard:
