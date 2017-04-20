@@ -60,7 +60,8 @@ By default drag is possible by any place of `GridsterItem` component.
 Angular2gridster module provide possibility to add new item to dashboard by drag n drop. By this solution user can by one gesture add widget and chose on which position he wants to place it. This function similar to one available on Android system - dragging widget from Widget Bar to Dashboard.
 Enabling this solution is as simple as creating set of elements that will be used as widget prototype and assign `gridsterItemPrototype` directive:
 ```html
-<div gridsterItemPrototype [config]="{helper: true}" [w]="2" [h]="1" (drop)="addWidget($event)"></div>
+<div gridsterItemPrototype [config]="{helper: true}" [w]="2" [h]="1" 
+     (drop)="addWidget($event)"></div>
 ```
 Config attribute has `helper` option that if set on `true`, element it self will not be dragging but clone that will be created on drag start.
 
