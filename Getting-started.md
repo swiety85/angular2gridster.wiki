@@ -31,7 +31,7 @@ export class AppModule { }
 The example it imports in AppModule, but it could also be imported in any other module - depends where you want to use it.
 
 ## Dashboard with drag and resize
-It's enough to place following code in component your want to render dashboard:
+It's enough to place following code in component you want to render dashboard:
 ```html
   <gridster [options]="gridsterOptions" [draggableOptions]="{ handlerClass: 'panel-heading' }">
 
