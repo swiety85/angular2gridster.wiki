@@ -2,8 +2,8 @@
 1. [Installation](#installation)
 2. [Dashboard with drag and resize](#dashboard-with-drag-and-resize)
 3. [Adding widgets by drag from outside](#adding-widgets-by-drag-from-outside)
-4. Dynamic dashboard configuration change
-5. Responsive behaviour
+4. [Dynamic dashboard configuration change](#dynamic-dashboard-configuration-change)
+5. [Responsive behaviour](#responsive-behaviour)
 
 ## Installation
 ```shell
@@ -130,4 +130,20 @@ You can update configuration directly in template as well:
 ```
 More info about GridsterComponent API in API documentation.
 ## Responsive behaviour
+Responsiveness is not a feature out of the box. To make Gridster dashboard react on window resize we need to use GridsterComponent API as follows:
+```js
+import { Component, HostListener, ViewChild } from '@angular/core';
+import { GridsterComponent } from 'angular2gridster';
 
+@Component({
+  ...
+})
+export class MyDashboardComponent {
+  @ViewChild(GridsterComponent) gridster: GridsterComponent;
+  @HostListener('window:resize', ['$event'])
+  onResize(event) {
+    this.gridster.reload();
+  }
+  ...
+```
+In near future it's planned to be configurable. More info in [Mobile view](https://github.com/swiety85/angular2gridster/issues/19) issue.
