@@ -78,7 +78,7 @@ addWidget(event: any) {
 }
 ```
 ## Dynamic dashboard configuration change
-Changing configuration of Gridster after it's initialized is possible by using API of Gridster component. First we need to access GridsterComponent in our custom component and setOption method.
+Changing configuration of Gridster after it's initialized is possible by using API of Gridster component. First we need to access GridsterComponent in our component then use setOption method and on the end reload. Maybe it is seams to be complicated, but it isn't:
 ```js
 import { Component, ViewChild } from '@angular/core';
 import { GridsterComponent } from 'angular2gridster';
@@ -109,9 +109,25 @@ export class MyDashboardComponent {
     this.gridster.setOption('resizable', gridsterOptions.dragAndDrop)
       .reload();
   }
-
 }
 ```
+You can update configuration directly in template as well:
+```html
+  ...
+  <input type="checkbox" [(ngModel)]="gridsterOptions.dragAndDrop" value="true"
+         (change)="gridster.setOption('dragAndDrop', gridsterOptions.dragAndDrop).reload()"> Draggable
 
+  <input type="checkbox" [(ngModel)]="gridsterOptions.resizable" value="true"
+         (change)="gridster.setOption('resizable', gridsterOptions.resizable).reload()"> Resizable
+
+  <input type="radio" [(ngModel)]="gridsterOptions.direction" value="horizontal"
+           (change)="gridster.setOption('direction', 'horizontal').reload()"> Horizontal
+
+  <input type="radio" [(ngModel)]="gridsterOptions.direction" value="vertical"
+           (change)="gridster.setOption('direction', 'vertical').reload()"> Vertical
+
+  ...
+```
+More info about GridsterComponent API in API documentation.
 ## Responsive behaviour
 
