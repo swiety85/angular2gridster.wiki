@@ -1,9 +1,10 @@
 ## Contents
-1. [GridsterComponent](#GridsterComponent)
-2. [GridsterItemComponent](#GridsterItemComponent)
-3. [GridsterItemPrototypeDirective](#GridsterItemPrototypeDirective)
+1. [GridsterComponent](#gridstercomponent)
+2. [GridsterItemComponent](#gridsteritemcomponent)
+3. [GridsterItemPrototypeDirective](#gridsteritemprototypedirective)
 
 ## GridsterComponent
+
 ### Inputs
 * **options** - object literal with Gridster options. Object accepts following options:
 
@@ -29,9 +30,10 @@
 | handlerClass     | string        |  | Class name as a selector for drag handler in gridster item. |
 
 ### Outputs
-* **gridsterPositionChange** - event fired on each position change. As a param it provides list of [GridListItems](#GridListItem) of component that position has changed.
-* **resize** - event fired on each resize. As a param it provides [GridListItem](#GridListItem) of component that size has changed.
+* **gridsterPositionChange** - event fired on each position change. `$event` is a list of [GridListItems](#gridlistitem) of component that position has changed.
+* **resize** - event fired on each resize. `$event` is single [GridListItem](#gridlistitem) of component that size has changed.
 
+### HTML Example
 Here is an example how template with all these attribute would look:
 ```html
 <gridster [options]="gridsterOptions" [draggableOptions]="gridsterDraggableOptions"
@@ -42,4 +44,43 @@ Here is an example how template with all these attribute would look:
 
 ## GridsterItemComponent
 
+### Inputs
+
+* **x** - horizontal item position (counted in cell amount)
+* **y** - vertical item position (counted in cell amount)
+* **w** - item width (counted in cell amount). This also work with two way binding.
+* **h** - item height (counted in cell amount). This also work with two way binding.
+
+### Outputs
+
+* **xChange** - fired on x position changed. `$event` is x position after change.
+* **yChange** - fired on y position changed. `$event` is y position after change.
+* **wChange** - fired on width changed. `$event` is w position after change.
+* **hChange** - fired on height changed. `$event` is h position after change.
+
+### HTML Example
+
+```html
+<gridster-item *ngFor="..."
+               [(x)]="widget.x" [(y)]="widget.y"
+               [(w)]="widget.w" [(h)]="widget.h">
+</gridster-item>
+```
+or
+```html
+<gridster-item *ngFor="..."
+               [x]="widget.x" [y]="widget.y" (xChange)="change($event)" (yChange)="change($event)"
+               [w]="widget.w" [h]="widget.h" (wChange)="change($event)" (hChange)="change($event)">
+</gridster-item>
+```
+
 ## GridsterItemPrototypeDirective
+
+### Inputs
+
+### Outputs
+
+### HTML Example
+
+## GridListItem
+
