@@ -23,6 +23,14 @@ GridsterComponent accepts following inputs:
 | defaultItemHeight | number    | 1            | When new item is pushed without `h` attribute, this value (in cell amount) will then be assigned. |
 
 * draggableOptions - 
+
+| Option        | type          | Default      | Description  |
+| :------------ |:-------------:|:------------:| :----------- |
+| handlerClass     | string        |  |  |
+| zIndex     | string        |  |  |
+| scroll     | string        |  |  |
+| containment     | string        |  |  |
+
 and following outputs:
 * gridsterPositionChange
 * resize
