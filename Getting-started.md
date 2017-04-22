@@ -78,6 +78,40 @@ addWidget(event: any) {
 }
 ```
 ## Dynamic dashboard configuration change
+Changing configuration of Gridster after it's initialized is possible by using API of Gridster component. First we need to access GridsterComponent in our custom component and setOption method.
+```js
+import { Component, ViewChild } from '@angular/core';
+import { GridsterComponent } from 'angular2gridster';
+
+@Component({
+  ...
+})
+export class MyDashboardComponent {
+  @ViewChild(GridsterComponent) gridster: GridsterComponent;
+  ...
+  addLine () {
+    this.gridster.setOption('lanes', ++this.gridsterOptions.lanes)
+      .reload();
+  }
+  removeLine () {
+    this.gridster.setOption('lanes', --this.gridsterOptions.lanes)
+      .reload();
+  }
+  changeDirection(direction: string) {
+    this.gridster.setOption('direction', direction)
+      .reload();
+  }
+  toggleDraggable() {
+    this.gridster.setOption('dragAndDrop', gridsterOptions.dragAndDrop)
+      .reload();
+  }
+  toggleResizable() {
+    this.gridster.setOption('resizable', gridsterOptions.dragAndDrop)
+      .reload();
+  }
+
+}
+```
 
 ## Responsive behaviour
 
