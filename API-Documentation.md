@@ -4,8 +4,8 @@
 3. [GridsterItemPrototypeDirective](#GridsterItemPrototypeDirective)
 
 ## GridsterComponent
-GridsterComponent accepts following inputs:
-* options - this attribute expects object literal with Gridster options to be given. Gridster accepts following options:
+### Inputs
+* **options** - object literal with Gridster options. Object accepts following options:
 
 
 | Option        | type          | Default      | Description  |
@@ -22,19 +22,22 @@ GridsterComponent accepts following inputs:
 | defaultItemWidth | number     | 1            | When new item is pushed without `w` attribute, this value (in cell amount) will then be assigned. |
 | defaultItemHeight | number    | 1            | When new item is pushed without `h` attribute, this value (in cell amount) will then be assigned. |
 
-* draggableOptions - 
+* **draggableOptions** - object literal with Gridster draggable options. Object accepts following options:
 
 | Option        | type          | Default      | Description  |
 | :------------ |:-------------:|:------------:| :----------- |
-| handlerClass     | string        |  |  |
-| zIndex     | string        |  |  |
-| scroll     | string        |  |  |
-| containment     | string        |  |  |
+| handlerClass     | string        |  | Class name as a selector for drag handler in gridster item. |
 
-and following outputs:
-* gridsterPositionChange
-* resize
+### Outputs
+* **gridsterPositionChange** - event fired on each position change. As a param it provides list of [GridListItems](#GridListItem) of component that position has changed.
+* **resize** - event fired on each resize. As a param it provides [GridListItem](#GridListItem) of component that size has changed.
+
+Here is an example how template with all these attribute would look:
 ```html
+<gridster [options]="gridsterOptions" [draggableOptions]="gridsterDraggableOptions"
+          (gridsterPositionChange)="positionsChanged($event)" (resize)="itemResize($event)">
+  ...
+</gridster>
 ```
 
 ## GridsterItemComponent
