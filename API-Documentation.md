@@ -4,6 +4,31 @@
 3. [GridsterItemPrototypeDirective](#GridsterItemPrototypeDirective)
 
 ## GridsterComponent
+GridsterComponent accepts following inputs:
+* options - this attribute expects object literal with Gridster options to be given. Gridster accepts following options:
+
+
+| Option        | type          | Default      | Description  |
+| :------------ |:-------------:|:------------ | :----------- |
+| direction     | string        | 'horizontal' |  |
+
+** direction (string) default='horizontal'
+** lanes (number) default=5
+** widthHeightRatio (number) default=1
+** dragAndDrop?: boolean;
+** resizable?: boolean;
+** minWidth?: number;
+** minHeight?: number;
+** maxWidth?: number;
+** maxHeight?: number;
+** defaultItemWidth?: number;
+** defaultItemHeight?: number;
+* draggableOptions - 
+and following outputs:
+* gridsterPositionChange
+* resize
+```html
+```
 
 ## GridsterItemComponent
 
