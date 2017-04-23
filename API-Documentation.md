@@ -96,9 +96,15 @@ or
 
 | Option        | type          | Default      | Description  |
 | :------------ |:-------------:|:------------:| :----------- |
-| helper     | boolean        | false |   |
+| helper     | boolean        | false | If set on `true`, element it self will not be dragged but clone that will be created on drag start. |
 
 ### Outputs
+
+* **drop** - fires when user drops element over Gridster dashboard. This is an event on which you should push new item on items list. `$event` object provides following properties: item
+* **start** - fires when user starts dragging element
+* **cancel** - fires when user drops element outside of Gridster dashboard
+* **enter** - fires when user by dragging enters Gridster area
+* **out** - fires when user by dragging leaves Gridster area
 
 ### HTML Example
 
