@@ -2,6 +2,7 @@
 1. [GridsterComponent](#gridstercomponent)
 2. [GridsterItemComponent](#gridsteritemcomponent)
 3. [GridsterItemPrototypeDirective](#gridsteritemprototypedirective)
+4. [GridListItem](#gridlistitem)
 
 ## GridsterComponent
 
@@ -32,6 +33,19 @@
 ### Outputs
 * **gridsterPositionChange** - event fired on each position change. `$event` is a list of [GridListItems](#gridlistitem) of component that position has changed.
 * **resize** - event fired on each resize. `$event` is single [GridListItem](#gridlistitem) of component that size has changed.
+
+### Component API
+
+GridsterComponent can directly be access by `@ViewChild` decorator and used for dynamically changing options. It provides following methods:
+
+* **setOption** - expects two params to be given: optionName and value. Should be used when we want to dynamically change Gridster option. The method can be chained when we need to set many options at once. To apply changed options we should call `reload` method. Example:
+```js
+    this.gridster
+      .setOption('lanes', 6)
+      .setOption('direction', 'horizontal')
+      .reload();
+```
+* **reload** - method responsible for recalculating all items positions and sizes and applying them on dashboard. It should be called after each Gridster configuration change in run time.
 
 ### HTML Example
 Here is an example how template with all these attribute would look:
