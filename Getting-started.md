@@ -63,7 +63,7 @@ Enabling this solution is as simple as creating set of elements that will be use
 <div gridsterItemPrototype [config]="{helper: true}" [w]="2" [h]="1" 
      (drop)="addWidget($event)"></div>
 ```
-Config attribute has `helper` option that if set on `true`, element it self will not be dragging but clone that will be created on drag start.
+Config attribute has `helper` option that if set on `true`, element it self will not be dragged but clone that will be created on drag start.
 
 Directive itself will not add any widget to Dashboard, so you have to do it manually. To do so, you should register listener on `drop` event that provide an `$event.item` object that contains all needed data for creating new widget (coords, size, etc.):
 ```js
