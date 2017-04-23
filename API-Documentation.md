@@ -92,6 +92,12 @@ or
 
 ### Inputs
 
+* **config** - object literal with GridsterItemPrototype configuration. Object accepts following options:
+
+| Option        | type          | Default      | Description  |
+| :------------ |:-------------:|:------------:| :----------- |
+| helper     | boolean        | false |   |
+
 ### Outputs
 
 ### HTML Example
