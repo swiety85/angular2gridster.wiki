@@ -43,7 +43,7 @@ It's enough to place following code in component you want to render dashboard:
 </gridster>
 ```
 
-Gridster configuration can be defined as follows:
+Gridster configuration can be defined as follows (more info [here](https://github.com/swiety85/angular2gridster/wiki/API-Documentation#gridstercomponent)):
 ```js
 widgets: Array<any> = [...];
 gridsterOptions = {
