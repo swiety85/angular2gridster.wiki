@@ -92,6 +92,8 @@ or
 
 ### Inputs
 
+* **w** - (optional) item width (counted in cell amount). If not given Gridster will try to find most suitable place automatically.
+* **h** - (optional) item height (counted in cell amount). If not given Gridster will try to find most suitable place automatically.
 * **config** - object literal with GridsterItemPrototype configuration. Object accepts following options:
 
 | Option        | type          | Default      | Description  |
@@ -115,6 +117,11 @@ or
     * **gridster** - [GridsterComponent](#gridstercomponent) object that prototype has been left from
 
 ### HTML Example
+Here is an example how template with all these attribute would look:
+```html
+    <div gridsterItemPrototype [config]="{helper: true}" [w]="1" [h]="1"
+         (drop)="addWidget($event)" (enter)="over($event)" (out)="out($event)"></div>
+```
 
 ## GridListItem
 
