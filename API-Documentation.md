@@ -125,3 +125,11 @@ Here is an example how template with all these attribute would look:
 
 ## GridListItem
 
+GridListItem is an adapter method for different kind of objects (GridsterItemComponent, GridsterItemPrototypeComponent, Object) and it provides core information about item.
+
+### Object API
+
+* itemComponent -
+* itemComponent -
+* itemComponent -
+* itemComponent -
