@@ -129,7 +129,15 @@ GridListItem is an adapter method for different kind of objects (GridsterItemCom
 
 ### Object API
 
-* itemComponent -
-* itemComponent -
-* itemComponent -
-* itemComponent -
+Properties:
+* itemComponent - (nullable) reference to original [GridsterItemComponent](#gridsteritemcomponent) that item was build from.
+* itemPrototype - (nullable) reference to original [GridsterItemPrototypeDirective](#gridsteritemprototypedirective) that item was build from.
+* itemObject - (nullable) reference to original object literal that item was build from.
+* $element - DOMElement representation
+* x - item horizontal position (cells amount)
+* y - item vertical position (cells amount)
+* w - item width (cells amount)
+* h - item height (cells amount)
+
+Methods:
+* clone() - method that creates new instance of GridListItem with the same data.
