@@ -134,8 +134,8 @@ Properties:
 * itemPrototype - (nullable) reference to original [GridsterItemPrototypeDirective](#gridsteritemprototypedirective) that item was build from.
 * itemObject - (nullable) reference to original object literal that item was build from.
 * $element - DOMElement representation
-* x - item horizontal position (cells amount)
-* y - item vertical position (cells amount)
+* x - (nullable) item horizontal position (cells amount)
+* y - (nullable) item vertical position (cells amount)
 * w - item width (cells amount)
 * h - item height (cells amount)
 
