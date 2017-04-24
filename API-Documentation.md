@@ -100,11 +100,19 @@ or
 
 ### Outputs
 
-* **drop** - fires when user drops element over Gridster dashboard. This is an event on which you should push new item on items list. `$event` object provides following properties: item
-* **start** - fires when user starts dragging element
-* **cancel** - fires when user drops element outside of Gridster dashboard
-* **enter** - fires when user by dragging enters Gridster area
-* **out** - fires when user by dragging leaves Gridster area
+* **drop** - fires when user drops element over Gridster dashboard. This is an event on which you should push new item on items list. `$event` object provides following properties:
+    * **item** - [GridListItem](#gridlistitem) object represents dragged prototype
+    * **gridster** - [GridsterComponent](#gridstercomponent) object that prototype has been dropped on
+* **start** - fires when user starts dragging element. `$event` object provides following properties:
+    * **item** - [GridListItem](#gridlistitem) object represents dragged prototype
+* **cancel** - fires when user drops element outside of Gridster dashboard. `$event` object provides following properties:
+    * **item** - [GridListItem](#gridlistitem) object represents dragged prototype
+* **enter** - fires when user by dragging enters Gridster area. `$event` object provides following properties:
+    * **item** - [GridListItem](#gridlistitem) object represents dragged prototype
+    * **gridster** - [GridsterComponent](#gridstercomponent) object that prototype has been entered over
+* **out** - fires when user by dragging leaves Gridster area. `$event` object provides following properties:
+    * **item** - [GridListItem](#gridlistitem) object represents dragged prototype
+    * **gridster** - [GridsterComponent](#gridstercomponent) object that prototype has been left from
 
 ### HTML Example
 
