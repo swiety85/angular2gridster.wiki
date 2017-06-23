@@ -11,3 +11,9 @@ Just to throw it all somewhere
 * [x] Dynamically assigning most suitable position for new item
 * [ ] Mobile view - responsive behaviour with configurable breakpoints
 * [x] Adding new items by dragging from outside
+* [ ] Maximize single item
+* [ ] List view - change items width to occupy 100% gridster space without changing items positions or sizes. It should change styles to not have fixed width and height
+* [ ] Flexible item size - possible to set item min width and height - it will allow item to shrink to try to fit in one row when lanes amount has dynamically changed
+* [ ] Fit gridster to window (horizontally and vertically)
+* [ ] Add gridster option to switch of gravity (pull items left/up) e.g. direction: 'none'
+* [ ] Use CSS transform:translate in place of changing CSS left, top properties - as a performance optimization
