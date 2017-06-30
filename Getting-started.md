@@ -148,20 +148,58 @@ You can update configuration directly in template as well:
 ```
 More info about GridsterComponent API in API documentation.
 ## Responsive behaviour
-Responsiveness is not a feature out of the box. To make Gridster dashboard react on window resize we need to use GridsterComponent API as follows:
-```js
-import { Component, HostListener, ViewChild } from '@angular/core';
-import { GridsterComponent } from 'angular2gridster';
+First of all to make your Gridster adopt item sizes to window on resize event you just need to set `responsiveView: true`. It means that you don't need anymore `onResize(event) { this.gridster.reload() }`.
+Dashboard should look good in all devices - smartphones, tablets laptops and big resolution screens. Angular2gridster takes care about this topic by providing you easly configurable `responsiveOptions`.
+`responsiveOptions` is a new property that is flat list of options that will extend "default" configuration when specific breakpoint will match.
+Angular2gridster uses [Mobile first design](http://moboom.com/blog-post/what-is-mobile-first-design-and-why-should-i-care/e14c121f-f539-aa88-23a1-5217e7b71283), so "default" configuration is dedicated for the smallest view and every object in `responsiveOptions` is an extension for breakpoint with minWidth;
+The amount of breakpoints to configure is limited. This is a list of breakpoints possible to use with its minWidths:
+* sm: 576, // Small devices
+* md: 768, // Medium devices
+* lg: 992, // Large devices
+* xl: 1200 // Extra large
 
-@Component({
-  ...
-})
-export class MyDashboardComponent {
-  @ViewChild(GridsterComponent) gridster: GridsterComponent;
-  @HostListener('window:resize', ['$event'])
-  onResize(event) {
-    this.gridster.reload();
-  }
-  ...
+And how to use this - the example will explain best:
+
+```js
+    gridsterOptions = {
+        // core configuration is default one - for smallest view. It has hidden minWidth: 0.
+        lanes: 2, // amount of lanes (cells) in the grid
+        direction: 'vertical', // floating top - vertical, left - horizontal
+        dragAndDrop: true, // enable/disable drag and drop for all items in grid
+        resizable: true, // enable/disable resizing by drag and drop for all items in grid
+        widthHeightRatio: 1, // proportion between item width and height
+        adoptingGridsterSize: true,
+        responsiveView: true, // turn on adopting items sizes on window resize and enable responsiveOptions
+        responsiveDebounce: 500, // window resize debounce time
+        // List of different gridster configurations for different breakpoints.
+        // Each breakpoint is defined by name stored in "breakpoint" property. There is fixed set of breakpoints
+        // available to use with default minWidth assign to each.
+        // - sm: 576 - Small devices
+        // - md: 768 - Medium devices
+        // - lg: 992 - Large devices
+        // - xl: 1200 - Extra large
+        // MinWidth for each breakpoint can be overwritten like it's visible below.
+        // ResponsiveOptions can overwrite default configuration with any option available.
+        responsiveOptions: [
+            {
+                breakpoint: 'sm',
+                lanes: 3
+            },
+            {
+                breakpoint: 'md',
+                minWidth: 768,
+                lanes: 4
+            },
+            {
+                breakpoint: 'lg',
+                minWidth: 1250,
+                lanes: 6
+            },
+            {
+                breakpoint: 'xl',
+                minWidth: 1800,
+                lanes: 8
+            }
+        ]
+    }
 ```
-In near future it's planned to be configurable. More info in [Mobile view](https://github.com/swiety85/angular2gridster/issues/19) issue.
