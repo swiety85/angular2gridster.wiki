@@ -149,6 +149,7 @@ You can update configuration directly in template as well:
 More info about GridsterComponent API in API documentation.
 ## Responsive behaviour
 First of all to make your Gridster adopt item sizes to window on resize event you just need to set `responsiveView: true`. It means that you don't need anymore `onResize(event) { this.gridster.reload() }`.
+
 Dashboard should look good in all devices - smartphones, tablets laptops and big resolution screens. Angular2gridster takes care about this topic by providing you easly configurable `responsiveOptions`.
 `responsiveOptions` is a new property that is flat list of options that will extend "default" configuration when specific breakpoint will match.
 Angular2gridster uses [Mobile first design](http://moboom.com/blog-post/what-is-mobile-first-design-and-why-should-i-care/e14c121f-f539-aa88-23a1-5217e7b71283), so "default" configuration is dedicated for the smallest view and every object in `responsiveOptions` is an extension for breakpoint with minWidth;
