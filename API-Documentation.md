@@ -156,6 +156,19 @@ Properties:
 * y - (nullable) item vertical position (cells amount)
 * w - item width (cells amount)
 * h - item height (cells amount)
+* dragAndDrop - (getter) informs if item is draggable
+* resizable - (getter) informs if item is resizable
 
 Methods:
-* clone() - method that creates new instance of GridListItem with the same data.
+* copy(): GridListItem - method that creates new instance of GridListItem with the same data.
+* copyForBreakpoint(breakpoint?): GridListItem - method that creates new instance of GridListItem with the same data taken from config for given breakpoint.
+* getValueX(breakpoint?): number
+* setValueX(breakpoint?)
+* getValueY(breakpoint?): number
+* setValueY(breakpoint?)
+* hasPositions(breakpoint?): boolean
+* applyPosition(gridster?: GridsterService) - apply coords (px) to item in DOM for given Gridster
+* calculatePosition(gridster?: GridsterService): {left: number, top: number} - calculate item DOM coords (px) for given Gridster
+* applySize(gridster?: GridsterService) - apply width and height (px) to item in DOM for given Gridster
+* calculateSize(gridster?: GridsterService): {width: number, height: number} - calculate item DOM width and height (px) for given Gridster
+* BREAKPOINTS - static property = ['sm', 'md', 'lg', 'xl']
