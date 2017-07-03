@@ -62,27 +62,47 @@ Here is an example how template with all these attribute would look:
 * **y** - vertical item position (counted in cell amount)
 * **w** - item width (counted in cell amount). This also work with two way binding.
 * **h** - item height (counted in cell amount). This also work with two way binding.
+* **options** - object literal defining item options. Possible properties:
+    * **minWidth** - (default=1) minimal item width (in lanes) - it restricts resizing by drag n drop.
+    * **minHeight** - (default=1) minimal item height (in lanes) - it restricts resizing by drag n drop.
+    * **maxWidth** - (default=Infinity) maximal item width (in lanes) - it restricts resizing by drag n drop.
+    * **maxHeight** - (default=Infinity) maximal item height (in lanes) - it restricts resizing by drag n drop.
+    * **defaultWidth** - (default=1) default item width (in lanes) when new item is pushed to gridster items list without width assign.
+    * **defaultHeight** - (default=1) default item height (in lanes) when new item is pushed to gridster items list without height assign.
+* **dragAndDrop** - if false, prevents item to be movable - by dragging or by pulling items by dragging other item.
+* **resizable** - if false, prevents item to be resizable by drag n drop.
 
 ### Outputs
 
 * **xChange** - fired on x position changed. `$event` is x position after change.
 * **yChange** - fired on y position changed. `$event` is y position after change.
+* **xSmChange** - fired on x position changed in `sm` breakpoint. `$event` is x position after change.
+* **ySmChange** - fired on y position changed in `sm` breakpoint. `$event` is y position after change.
+* **xMdChange** - fired on x position changed in `md` breakpoint. `$event` is x position after change.
+* **yMdChange** - fired on y position changed in `md` breakpoint. `$event` is y position after change.
+* **xLgChange** - fired on x position changed in `lg` breakpoint. `$event` is x position after change.
+* **yLgChange** - fired on y position changed in `lg` breakpoint. `$event` is y position after change.
+* **xXlChange** - fired on x position changed in `xl` breakpoint. `$event` is x position after change.
+* **yXlChange** - fired on y position changed in `xl` breakpoint. `$event` is y position after change.
 * **wChange** - fired on width changed. `$event` is w position after change.
 * **hChange** - fired on height changed. `$event` is h position after change.
+* **change** - fired on each item change (reposition or resize). `$event` is an object with following properties:
+** item: GridListItem  - item that has changed
+** changes: Array - list of properties that has changed: 'x', 'y', 'w', 'h'
+** breakpoint: string|null - name of breakpoint in which event was fired. If smallest view or when no responsive options is defined it passes `null`.
 
 ### HTML Example
 
 ```html
-<gridster-item *ngFor="..."
-               [(x)]="widget.x" [(y)]="widget.y"
-               [(w)]="widget.w" [(h)]="widget.h">
-</gridster-item>
-```
-or
-```html
-<gridster-item *ngFor="..."
-               [x]="widget.x" [y]="widget.y" (xChange)="change($event)" (yChange)="change($event)"
-               [w]="widget.w" [h]="widget.h" (wChange)="change($event)" (hChange)="change($event)">
+<gridster-item *ngFor="let item of items" (change)="itemChanged($event)"
+               [(x)]="widget.z" // or: [x]="widget.x" (xChange)="reposition(item, $event)"
+               [(y)]="widget.y"
+               [(w)]="widget.w" [(h)]="widget.h"
+               [(xSm)]="widget.xSm" [(ySm)]="widget.ySm"
+               [(xMd)]="widget.xMd" [(yMd)]="widget.yMd"
+               [(xLg)]="widget.xLg" [(yLg)]="widget.yLg"
+               [(xXl)]="widget.xXl" [(yXl)]="widget.yXl"
+>
 </gridster-item>
 ```
 
