@@ -158,6 +158,7 @@ Properties:
 * h - item height (cells amount)
 * dragAndDrop - (getter) informs if item is draggable
 * resizable - (getter) informs if item is resizable
+* BREAKPOINTS - static property = ['sm', 'md', 'lg', 'xl']
 
 Methods:
 * copy(): GridListItem - method that creates new instance of GridListItem with the same data.
@@ -171,4 +172,3 @@ Methods:
 * calculatePosition(gridster?: GridsterService): {left: number, top: number} - calculate item DOM coords (px) for given Gridster
 * applySize(gridster?: GridsterService) - apply width and height (px) to item in DOM for given Gridster
 * calculateSize(gridster?: GridsterService): {width: number, height: number} - calculate item DOM width and height (px) for given Gridster
-* BREAKPOINTS - static property = ['sm', 'md', 'lg', 'xl']
