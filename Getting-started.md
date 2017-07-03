@@ -148,16 +148,12 @@ You can update configuration directly in template as well:
 ```
 More info about GridsterComponent API in API documentation.
 ## Responsive behaviour
-First of all to make your Gridster adopt item sizes to window on resize event you just need to set `responsiveView: true`. It means that you don't need anymore `onResize(event) { this.gridster.reload() }`.
+First of all to make your Gridster adopt item sizes to window on resize event you just need to set `responsiveView: true`. It means that you don't need anymore `onResize(event) { this.gridster.reload() }`. Additional it's suggested to set debounce time on window resize by option: `responsiveDebounce`.
 
 Dashboard should look good in all devices - smartphones, tablets laptops and big resolution screens. Angular2gridster takes care about this topic by providing you easly configurable `responsiveOptions`.
 `responsiveOptions` is a new property that is flat list of options that will extend "default" configuration when specific breakpoint will match.
-Angular2gridster uses [Mobile first design](http://moboom.com/blog-post/what-is-mobile-first-design-and-why-should-i-care/e14c121f-f539-aa88-23a1-5217e7b71283), so "default" configuration is dedicated for the smallest view and every object in `responsiveOptions` is an extension for breakpoint with minWidth;
-The amount of breakpoints to configure is limited. This is a list of breakpoints possible to use with its minWidths:
-* sm: 576, // Small devices
-* md: 768, // Medium devices
-* lg: 992, // Large devices
-* xl: 1200 // Extra large
+Angular2gridster uses [Mobile first design](http://moboom.com/blog-post/what-is-mobile-first-design-and-why-should-i-care/e14c121f-f539-aa88-23a1-5217e7b71283), so "default" configuration is dedicated for the smallest view and every object in `responsiveOptions` is an extension for breakpoint defined by minWidth;
+The amount of breakpoints to configure is limited. You can use following: 'sm', 'md', 'lg', 'xl'.
 
 And how to use this - the example will explain best:
 
@@ -165,11 +161,11 @@ And how to use this - the example will explain best:
     gridsterOptions = {
         // core configuration is default one - for smallest view. It has hidden minWidth: 0.
         lanes: 2, // amount of lanes (cells) in the grid
-        direction: 'vertical', // floating top - vertical, left - horizontal
+        direction: 'horizontal', // floating top - vertical, left - horizontal
         dragAndDrop: true, // enable/disable drag and drop for all items in grid
         resizable: true, // enable/disable resizing by drag and drop for all items in grid
         widthHeightRatio: 1, // proportion between item width and height
-        adoptingGridsterSize: true,
+        shrink: true, // 
         responsiveView: true, // turn on adopting items sizes on window resize and enable responsiveOptions
         responsiveDebounce: 500, // window resize debounce time
         // List of different gridster configurations for different breakpoints.
@@ -184,21 +180,25 @@ And how to use this - the example will explain best:
         responsiveOptions: [
             {
                 breakpoint: 'sm',
+                direction: 'vertical',
                 lanes: 3
             },
             {
                 breakpoint: 'md',
                 minWidth: 768,
+                direction: 'vertical',
                 lanes: 4
             },
             {
                 breakpoint: 'lg',
                 minWidth: 1250,
+                direction: 'vertical',
                 lanes: 6
             },
             {
                 breakpoint: 'xl',
                 minWidth: 1800,
+                direction: 'vertical',
                 lanes: 8
             }
         ]
