@@ -162,10 +162,7 @@ And how to use this - the example will explain best:
         // core configuration is default one - for smallest view. It has hidden minWidth: 0.
         lanes: 2, // amount of lanes (cells) in the grid
         direction: 'horizontal', // floating top - vertical, left - horizontal
-        dragAndDrop: true, // enable/disable drag and drop for all items in grid
-        resizable: true, // enable/disable resizing by drag and drop for all items in grid
-        widthHeightRatio: 1, // proportion between item width and height
-        shrink: true, // 
+        resizable: false, // enable/disable resizing by drag and drop for all items in grid
         responsiveView: true, // turn on adopting items sizes on window resize and enable responsiveOptions
         responsiveDebounce: 500, // window resize debounce time
         // List of different gridster configurations for different breakpoints.
@@ -187,19 +184,22 @@ And how to use this - the example will explain best:
                 breakpoint: 'md',
                 minWidth: 768,
                 direction: 'vertical',
-                lanes: 4
+                lanes: 4,
+                resizable: true
             },
             {
                 breakpoint: 'lg',
                 minWidth: 1250,
                 direction: 'vertical',
-                lanes: 6
+                lanes: 6,
+                resizable: true
             },
             {
                 breakpoint: 'xl',
                 minWidth: 1800,
                 direction: 'vertical',
-                lanes: 8
+                lanes: 8,
+                resizable: true
             }
         ]
     }
