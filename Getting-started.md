@@ -163,6 +163,8 @@ And how to use this - the example will explain best:
         lanes: 2, // amount of lanes (cells) in the grid
         direction: 'horizontal', // floating top - vertical, left - horizontal
         resizable: false, // enable/disable resizing by drag and drop for all items in grid
+
+        // Responsive options:
         responsiveView: true, // turn on adopting items sizes on window resize and enable responsiveOptions
         responsiveDebounce: 500, // window resize debounce time
         // List of different gridster configurations for different breakpoints.
