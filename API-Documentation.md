@@ -17,12 +17,11 @@
 | widthHeightRatio | number     | 1            | What is the cell ration between width and height (e.g. if ratio will be 0.5 and widget will have size w=1, h=1 with item width=100px then height=50px).
 | dragAndDrop   | boolean       | true         | Indicate whether user can reposition gridster items on board by drag n drop. |
 | resizable     | boolean       | false        | Indicate whether user can resize items by drag n drop by edge or corner. |
-| minWidth      | number        | 1            | When `resizable` option is enabled what is minimum width (in cell amount), the item can be resized to. |
-| minHeight     | number        | 1            | When `resizable` option is enabled what is minimum height (in cell amount), the item can be resized to. |
-| maxWidth      | number        |              | When `resizable` option is enabled what is maximum width (in cell amount), the item can be resized to. |
-| maxHeight     | number        |              | When `resizable` option is enabled what is maximum height (in cell amount), the item can be resized to. |
-| defaultItemWidth | number     | 1            | When new item is pushed without `w` attribute, this value (in cell amount) will then be assigned. |
-| defaultItemHeight | number    | 1            | When new item is pushed without `h` attribute, this value (in cell amount) will then be assigned. |
+| shrink      | boolean        | false            | If true, Gridster element size fits all items and does not add additional space for dragging new elements. The size is increased only when item is dragged. |
+| responsiveView      | boolean        | false            | If true, Gridster items will automatically adopt its sizes on window resize to fit available space. |
+| responsiveDebounce      | number        | 0            | Debounce time (ms) applied on window resize when `responsiveView` is set to true. Because of performance it is suggested to set it. |
+| responsiveOptions      | Array        |             | List of options that will extend default options when browser window will match specific breakpoint. In responsive options are two additional options: **breakpoint** - name of breakpoint to configure ('sm', 'md', 'lg', 'xl), **minWidth** - (optional) the pixel window min width to match breakpoint. More info [here](https://github.com/swiety85/angular2gridster/wiki/Getting-started#responsive-behaviour). |
+
 
 * **draggableOptions** - object literal with Gridster draggable options. Object accepts following options:
 
@@ -31,8 +30,7 @@
 | handlerClass     | string        |  | Class name as a selector for drag handler in gridster item. |
 
 ### Outputs
-* **gridsterPositionChange** - event fired on each position change. `$event` is a list of [GridListItems](#gridlistitem) of component that position has changed.
-* **resize** - event fired on each resize. `$event` is single [GridListItem](#gridlistitem) of component that size has changed.
+* **optionsChange** - event fired on match a breakpoint defined by `responsiveOptions`. `$event` is an object literal that delivers all options used to render gridster for current breakpoint.
 
 ### Component API
 
