@@ -10,7 +10,7 @@ The module provide following components/directives:
 * _GridsterItemComponent_ - represets dashboard widgets. It provides different set of features like dragging, resizing etc. This component is integral part of _GridsterComponent_ and can only be rendered inside the board.
 * _GridsterItemPrototypeDirective_ - tool for adding new items in the board by drag and drop "prototype" element.
 
-Learn more about "How To Use".
+Learn more about in [Getting started](https://github.com/swiety85/angular2gridster/wiki/Getting-started).
 
 ## Why Angular2gridster?
 Common Gridster project is well known solution that helps developers to provide easy configurable and manageable dashboard solution.
