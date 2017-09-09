@@ -18,3 +18,4 @@ Just to throw it all somewhere
 * [ ] Add gridster option to switch of gravity (pull items left/up) e.g. direction: 'none'
 * [ ] Use CSS transform:translate in place of changing CSS left, top properties - as a performance optimization
 * [ ] New GridsterItem option to dynamically calculate and apply height/width of the item that the content will not have to be scrolled
+* [ ] Layout packing algorithm - removing any gaps between items
