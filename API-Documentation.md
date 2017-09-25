@@ -20,6 +20,7 @@
 | shrink      | boolean        | false            | If true, Gridster element size fits all items and does not add additional space for dragging new elements. The size is increased only when item is dragged. |
 | responsiveView      | boolean        | false            | If true, Gridster items will automatically adopt its sizes on window resize to fit available space. |
 | responsiveDebounce      | number        | 0            | Debounce time (ms) applied on window resize when `responsiveView` is set to true. Because of performance it is suggested to set it. |
+| useCSSTransforms      | boolean        | false        | Uses CSS3 translate() instead of position top/left. This makes about 6x faster render performance. |
 | responsiveOptions      | Array        |             | List of options that will extend default options when browser window will match specific breakpoint. In responsive options are two additional options: **breakpoint** - name of breakpoint to configure ('sm', 'md', 'lg', 'xl), **minWidth** - (optional) the pixel window min width to match breakpoint. More info [here](https://github.com/swiety85/angular2gridster/wiki/Getting-started#responsive-behaviour). |
 
 
