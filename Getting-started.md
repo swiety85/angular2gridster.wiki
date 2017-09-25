@@ -69,6 +69,7 @@ gridsterOptions = {
   direction: 'vertical', // items floating direction: vertical/horizontal
   dragAndDrop: true, // possible to change items position by drag n drop
   resizable: true // possible to resize items by drag n drop by item edge/corner
+  useCSSTransforms: true, // improves rendering performance by using CSS transform in place of left/top
 };
 ```
 `DraggableOptions` is optional configuration. In this example it defines that dragging widgets should be only possible by element with given class.
