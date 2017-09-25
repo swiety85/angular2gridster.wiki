@@ -1,5 +1,3 @@
-## Breaking changes in v.0.6
-
 Configuration of GridsterItem should be now set by ´options´ attribute on GridsterItem component itself - not on Gridster options like before.
 Map between deprecated Gridster options and new adequate GridsterItem options:
 
