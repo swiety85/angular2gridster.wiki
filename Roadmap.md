@@ -16,6 +16,6 @@ Just to throw it all somewhere
 * [ ] Flexible item size - possible to set item min width and height - it will allow item to shrink to try to fit in one row when lanes amount has dynamically changed
 * [ ] Fit gridster to window (horizontally and vertically)
 * [ ] Add gridster option to switch of gravity (pull items left/up) e.g. direction: 'none'
-* [ ] Use CSS transform:translate in place of changing CSS left, top properties - as a performance optimization
+* [x] Use CSS transform:translate in place of changing CSS left, top properties - as a performance optimization
 * [ ] New GridsterItem option to dynamically calculate and apply height/width of the item that the content will not have to be scrolled
 * [ ] Layout packing algorithm - removing any gaps between items
