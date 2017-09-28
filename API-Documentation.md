@@ -88,7 +88,7 @@ Here is an example how template with all these attribute would look:
 * **wChange** - fired on width changed. `$event` is w position after change.
 * **hChange** - fired on height changed. `$event` is h position after change.
 * **change** - fired on each item change (reposition or resize). `$event` is an object with following properties:
-** item: GridListItem  - item that has changed
+** item: [GridListItem](#gridlistitem)  - item that has changed
 ** changes: Array - list of properties that has changed: 'x', 'y', 'w', 'h'
 ** breakpoint: string|null - name of breakpoint in which event was fired. If smallest view or when no responsive options is defined it passes `null`.
 
@@ -161,8 +161,8 @@ Properties:
 * resizable - (getter) informs if item is resizable
 
 Methods:
-* copy(): GridListItem - method that creates new instance of GridListItem with the same data.
-* copyForBreakpoint(breakpoint?): GridListItem - method that creates new instance of GridListItem with the same data taken from config for given breakpoint.
+* copy(): [GridListItem](#gridlistitem) - method that creates new instance of [GridListItem](#gridlistitem) with the same data.
+* copyForBreakpoint(breakpoint?): [GridListItem](#gridlistitem) - method that creates new instance of [GridListItem](#gridlistitem) with the same data taken from config for given breakpoint.
 * getValueX(breakpoint?): number
 * setValueX(breakpoint?)
 * getValueY(breakpoint?): number
