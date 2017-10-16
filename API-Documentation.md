@@ -15,7 +15,9 @@
 | direction     | string        | 'horizontal' | Indicates gridster items floating direction. Possible options: 'horizonatl' / 'vertical' / 'none'. When direction 'none' will be set, items will not be floated in any direction and other items will not adjust its position while dragging one. |
 | floating         | boolean        | true            | (gravity) If it's true, gridster will move item to very top or left (according to direction) to reduce space between items. If set to false gridster will allow to place an item in any position. |
 | lanes         | number        | 5            | Amount of grid cells dashboard is divided on. |
-| widthHeightRatio | number     | 1            | What is the cell ration between width and height (e.g. if ratio will be 0.5 and widget will have size w=1, h=1 with item width=100px then height=50px).
+| widthHeightRatio | number     | 1            | What is the cell ration between width and height (e.g. if ratio will be 0.5 and widget will have size w=1, h=1 with item width=100px then height=50px). |
+| cellWidth | number     |             | Indicate the width (in px) of one lane item. Alternative to "widthHeightRatio" option. Valid for direction="horizontal". |
+| cellHeight | number     |             | Indicate the height (in px) of one lane item. Alternative to "widthHeightRatio" option. Valid for direction="vertical". |
 | dragAndDrop   | boolean       | true         | Indicate whether user can reposition gridster items on board by drag n drop. |
 | resizable     | boolean       | false        | Indicate whether user can resize items by drag n drop by edge or corner. |
 | shrink      | boolean        | false            | If true, Gridster element size fits all items and does not add additional space for dragging new elements. The size is increased only when item is dragged. |
