@@ -35,6 +35,9 @@
 
 ### Outputs
 * **optionsChange** - event fired on match a breakpoint defined by `responsiveOptions`. `$event` is an object literal that delivers all options used to render gridster for current breakpoint.
+* **reflow** - event fired each time when Gridster recalculates and renders items. `$event` is an object literal with two properties:
+  * `isInit` - indicates if it is initial gridster rendering
+  * `gridsterComponent` - GridsterComponent instance that fires event
 
 ### Component API
 
