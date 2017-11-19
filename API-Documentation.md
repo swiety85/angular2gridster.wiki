@@ -33,6 +33,8 @@
 | Option        | type          | Default      | Description  |
 | :------------ |:-------------:|:------------:| :----------- |
 | handlerClass     | string        |  | Class name as a selector for drag handler in gridster item. |
+| scroll     | boolean        | true | If set to true, container auto-scrolls while dragging. |
+| scrollEdge     | number        | 36 | Distance in pixels from the edge of the viewport after which the viewport should scroll. Distance is relative to pointer, not the dragged item. Ignored if the scroll option is false. |
 
 ### Outputs
 * **optionsChange** - event fired on match a breakpoint defined by `responsiveOptions`. `$event` is an object literal that delivers all options used to render gridster for current breakpoint.
