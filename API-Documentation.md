@@ -103,7 +103,7 @@ Here is an example how template with all these attribute would look:
 * **start** - fired on start dragging/resizing event in gridster item. `$event` is an object with following properties:
     * item: [GridListItem](#gridlistitem)  - item that has changed
     * action: string - `resize` when resize event, `drag` when drag event
-* **stop** - fired on stop dragging/resizing event in gridster item. `$event` is an object with following properties:
+* **end** - fired on stop dragging/resizing event in gridster item. `$event` is an object with following properties:
     * item: [GridListItem](#gridlistitem)  - item that has changed
     * action: string - `resize` when resize event, `drag` when drag event
 
