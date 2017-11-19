@@ -97,9 +97,15 @@ Here is an example how template with all these attribute would look:
 * **wChange** - fired on width changed. `$event` is w position after change.
 * **hChange** - fired on height changed. `$event` is h position after change.
 * **change** - fired on each item change (reposition or resize). `$event` is an object with following properties:
-** item: [GridListItem](#gridlistitem)  - item that has changed
-** changes: Array - list of properties that has changed: 'x', 'y', 'w', 'h'
-** breakpoint: string|null - name of breakpoint in which event was fired. If smallest view or when no responsive options is defined it passes `null`.
+    * item: [GridListItem](#gridlistitem)  - item that has changed
+    * changes: Array - list of properties that has changed: 'x', 'y', 'w', 'h'
+    * breakpoint: string|null - name of breakpoint in which event was fired. If smallest view or when no responsive options is defined it passes `null`.
+* **start** - fired on start dragging/resizing event in gridster item. `$event` is an object with following properties:
+    * item: [GridListItem](#gridlistitem)  - item that has changed
+    * action: string - `resize` when resize event, `drag` when drag event
+* **stop** - fired on stop dragging/resizing event in gridster item. `$event` is an object with following properties:
+    * item: [GridListItem](#gridlistitem)  - item that has changed
+    * action: string - `resize` when resize event, `drag` when drag event
 
 ### HTML Example
 
