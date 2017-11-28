@@ -20,6 +20,7 @@
 | cellHeight | number     |             | Indicate the height (in px) of one lane item. Alternative to "widthHeightRatio" option. Valid for direction="vertical". |
 | dragAndDrop   | boolean       | true         | Indicate whether user can reposition gridster items on board by drag n drop. |
 | resizable     | boolean       | false        | Indicate whether user can resize items by drag n drop by edge or corner. |
+| resizeHandles     | Object       | { s: true, e: true, n: true, w: true, se: true, ne: true, sw: true, nw: true } | Defines in which direction resize is allowed. |
 | shrink      | boolean        | false            | If true, Gridster element size fits all items and does not add additional space for dragging new elements. The size is increased only when item is dragged. |
 | responsiveView      | boolean        | false            | If true, Gridster items will automatically adopt its sizes on window resize to fit available space. |
 | responsiveDebounce      | number        | 0            | Debounce time (ms) applied on window resize when `responsiveView` is set to true. Because of performance it is suggested to set it. |
