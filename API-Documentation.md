@@ -15,7 +15,7 @@
 | direction     | string        | 'horizontal' | Indicates gridster items floating direction. Possible options: 'horizonatl' / 'vertical' / 'none'. When direction 'none' will be set, items will not be floated in any direction and other items will not adjust its position while dragging one. |
 | floating         | boolean        | true            | (gravity) If it's true, gridster will move item to very top or left (according to direction) to reduce space between items. If set to false gridster will allow to place an item in any position. |
 | lanes         | number        | 5            | Amount of grid cells dashboard is divided on. |
-| lines     | Object       | { visible: false, color: '#d8d8d8',   width: 1} | Indicate the width (in px), color and visibility of one lines. |
+| lines     | Object       | { visible: false, color: '#d8d8d8',   width: 1, backgroundColor: 'pink'} | Indicate the width (in px), color and visibility of one lines. |
 | widthHeightRatio | number     | 1            | What is the cell ration between width and height (e.g. if ratio will be 0.5 and widget will have size w=1, h=1 with item width=100px then height=50px). |
 | cellWidth | number     |             | Indicate the width (in px) of one lane item. Alternative to "widthHeightRatio" option. Valid for direction="horizontal". |
 | cellHeight | number     |             | Indicate the height (in px) of one lane item. Alternative to "widthHeightRatio" option. Valid for direction="vertical". |
