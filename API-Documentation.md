@@ -100,6 +100,8 @@ Here is an example how template with all these attribute would look:
 * **hChange** - fired on height changed. `$event` is h position after change.
 * **change** - fired on each item change (reposition or resize). `$event` is an object with following properties:
     * item: [GridListItem](#gridlistitem)  - item that has changed
+    * isNew: true if item is newlly added
+    * oldValues: Object with old values of props that has changed. Possible props: 'x', 'y', 'w', 'h'
     * changes: Array - list of properties that has changed: 'x', 'y', 'w', 'h'
     * breakpoint: string|null - name of breakpoint in which event was fired. If smallest view or when no responsive options is defined it passes `null`.
 * **start** - fired on start dragging/resizing event in gridster item. `$event` is an object with following properties:
