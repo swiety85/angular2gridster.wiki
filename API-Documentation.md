@@ -133,6 +133,7 @@ Here is an example how template with all these attribute would look:
 
 * **w** - (optional) item width (counted in cell amount). If not given Gridster will try to find most suitable place automatically.
 * **h** - (optional) item height (counted in cell amount). If not given Gridster will try to find most suitable place automatically.
+* **w, h, wSm, hSm, wMd, hMd, wLg, hLg, wXl, hXl** - item width/height for different breakpoints, if gridster uses `responsiveSizes: true`. If any size is not set, gridster uses `w` and `h` as a fallback.
 * **config** - object literal with GridsterItemPrototype configuration. Object accepts following options:
 
 | Option        | type          | Default      | Description  |
