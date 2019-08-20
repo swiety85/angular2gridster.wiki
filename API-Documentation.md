@@ -28,6 +28,7 @@
 | useCSSTransforms      | boolean        | false        | Uses CSS3 translate() instead of position top/left. This makes about 6x faster render performance. |
 | tolerance      | string        | "pointer"        | Specifies which mode to use for checking whether a prototype item is hovering over a gridster.   Possible values: **"pointer"** - mouse pointer overlaps the gridster, **"fit"** - prototype item overlaps the gridster entirely, **"intersect"** - prototype item overlaps the gridster at least 50% in both directions, **"touch"** - prototype item overlaps the droppable any amount.|
 | responsiveSizes      | boolean        | false        |  If set to **false**, item size are the same for all breakpoints. When set to **true**, item size can be different for different breakpoints. In this case size will be binded to following attributes: w, h, wSm, hSm, wMd, hMd, wLg, hLg, wXl, hXl |
+| responsiveToParent | boolean | false | By default responsiveness uses window width. If this option is set to true then it uses Gridster element width to match the Gridster breakpoint. |
 | responsiveOptions      | Array        |             | List of options that will extend default options when browser window will match specific breakpoint. In responsive options are two additional options: **breakpoint** - name of breakpoint to configure ('sm', 'md', 'lg', 'xl), **minWidth** - (optional) the pixel window min width to match breakpoint. More info [here](https://github.com/swiety85/angular2gridster/wiki/Getting-started#responsive-behaviour). |
 
 
