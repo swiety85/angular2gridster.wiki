@@ -12,7 +12,7 @@
 
 | Option        | type          | Default      | Description  |
 | :------------ |:-------------:|:------------:| :----------- |
-| direction     | string        | 'horizontal' | Indicates gridster items floating direction. Possible options: 'horizonatl' / 'vertical' / 'none'. When direction 'none' will be set, items will not be floated in any direction and other items will not adjust its position while dragging one. |
+| direction     | string        | 'horizontal' | Indicates gridster items floating direction. Possible options: 'horizonatal' / 'vertical' / 'none'. When direction 'none' will be set, items will not be floated in any direction and other items will not adjust its position while dragging one. |
 | floating         | boolean        | true            | (gravity) If it's true, gridster will move item to very top or left (according to direction) to reduce space between items. If set to false gridster will allow to place an item in any position. |
 | lanes         | number        | 5            | Amount of grid cells dashboard is divided on. |
 | lines     | Object       | { visible: false, always: false, color: '#d8d8d8',   width: 1, backgroundColor: 'pink'} | Indicate the width (in px), color and visibility of one lines. |
